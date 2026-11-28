@@ -289,16 +289,36 @@
     return '';
   }
 
-  // bits/s for hls.js abrEwmaDefaultEstimate. Network Information
-  // downlink is Mbps when the browser exposes it (Chrome/Android).
-  function defaultBandwidthEstimate(){
+  // bits/s for the first ABR pick. Do not use navigator.connection.downlink:
+  // Chrome reports a coarse cap (often 10) on a phone as well as a desktop,
+  // so every Chromium client started on 1440p. Real fragments move the
+  // estimate after that. A 12e6 estimate clears the 1440p rung (~5.6).
+  // 720p is only for data-saver and slow-2g/2g/3g; everyone else, including
+  // phones on Wi-Fi or a normal LTE link, starts like a desktop.
+  function preferLowStart(){
     try {
-      const downlink = navigator.connection && navigator.connection.downlink;
-      if (typeof downlink === 'number' && isFinite(downlink) && downlink > 0) {
-        return downlink * 1e6;
-      }
+      const c = navigator.connection;
+      if (c && c.saveData) return true;
+      const t = c && c.effectiveType;
+      if (t === 'slow-2g' || t === '2g' || t === '3g') return true;
     } catch (e) {}
-    return isMobileClient() ? 1.5e6 : 8e6;
+    return false;
+  }
+
+  function defaultBandwidthEstimate(){
+    // 12 Mbit/s clears the 1440p rung (~5.6, sometimes a bit higher) on the
+    // first pick for any client that is not on data-saver or a slow link.
+    // testBandwidth is off: with two rungs it ignores this estimate and starts
+    // everyone at 720p until a speed test clears ~9.5 Mbit/s.
+    if (!preferLowStart()) return 12e6;
+    try {
+      const c = navigator.connection;
+      const t = c && c.effectiveType;
+      if (t === 'slow-2g' || t === '2g') return 4e5;
+      if (c && c.saveData) return 7e5;
+      if (t === '3g') return 9e5;
+    } catch (e) {}
+    return 1.2e6;
   }
 
   function setQualityLabel(name){
@@ -450,6 +470,9 @@
     }
 
     if (window.Hls && window.Hls.isSupported()){
+      // Data-saver and slow-2g/2g/3g stay on the first rung (720p in the master).
+      // Everyone else, including phones on Wi-Fi or a normal LTE link, is uncapped.
+      const lowStart = preferLowStart();
       const hls = new window.Hls({
         // Stay a few finished segments behind the edge so a 4s target
         // has room to arrive on a shaky mobile link.
@@ -457,11 +480,12 @@
         lowLatencyMode: false,
         // The on-page player is ~1136 px; capping by size would lock 720p.
         capLevelToPlayerSize: false,
-        // Let hls.js pick the start rung from the bandwidth estimate.
+        // Normal links: first pick uses the 12 Mbit/s estimate, so it starts at 1440p
+        // and steps down on its own if fragments come in late.
         // Do not set nextLevel/currentLevel/loadLevel: those disable ABR.
-        startLevel: -1,
+        startLevel: lowStart ? 0 : -1,
         autoLevelEnabled: true,
-        testBandwidth: true,
+        testBandwidth: false,
         abrEwmaDefaultEstimate: defaultBandwidthEstimate(),
         abrBandWidthFactor: 0.8,
         abrBandWidthUpFactor: 0.6,
@@ -493,6 +517,18 @@
       hls.attachMedia(video);
 
       hls.on(window.Hls.Events.MANIFEST_PARSED, function(){
+        // Data-saver and slow links stay on 720p. Everyone else is left uncapped.
+        try {
+          if (lowStart && hls.levels && hls.levels.length) {
+            let cap = 0;
+            for (let i = 0; i < hls.levels.length; i++) {
+              const h = hls.levels[i].height || 0;
+              if (h > 0 && h <= 800) cap = i;
+            }
+            hls.autoLevelCapping = cap;
+            hls.nextLoadLevel = cap;
+          }
+        } catch (e) {}
         video.play().catch(()=>{});
         markConnected(key, pane, status);
       });
