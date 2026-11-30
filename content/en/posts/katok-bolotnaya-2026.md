@@ -1,6 +1,6 @@
 ---
 title: "A skating rink opens on Bolotnaya Square on 1 December"
-date: 2026-11-30T12:00:00+03:00
+date: 2026-11-30T11:00:00+03:00
 draft: false
 translationKey: katok-bolotnaya-2026
 tags: ["skating rink", "New Year", "Bolotnaya", "Yakimanka"]
