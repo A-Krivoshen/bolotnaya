@@ -62,7 +62,7 @@ images:
   - src: /images/galleries/ges-2/2026-12-04-entrance-25.jpg
     caption: 4 December 2026. From entrance 25 of the House on the Embankment. GES-2 with its blue stacks and spire, Vodootvodny Canal, the monument to Peter I in the distance.
   - src: /images/galleries/ges-2/2026-12-04-spire.jpg
-    caption: 4 December 2026. The GES-2 spire close up, the embankment and the footbridge over the canal, houses on Sadovnicheskaya Street, fog.
+    caption: December 4, 2026. The GES-2 spire up close, the Vodootvodny Canal with a footbridge and houses on the embankment, fog.
 ---
 
 **GES-2** stands on Bolotnaya Embankment, next to the House on the Embankment — not the square, the neighbouring canal bank.
