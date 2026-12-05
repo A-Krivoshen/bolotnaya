@@ -67,27 +67,9 @@ button#theme-toggle[data-mode="auto"] #theme-auto {
 .sp-contact{margin-top:10px;font-size:13px;opacity:.86}
 .sp-contact a{color:var(--primary);text-decoration:underline;text-underline-offset:2px}
 
-.sp-banner{display:flex;justify-content:center;margin:10px 0 12px}
-.sp-banner__link{display:block;width:100%;max-width:970px}
-.sp-banner__img{display:block;width:100%;height:auto;border:0;border-radius:10px}
-/* FirstVDS draws a fixed 600×90 iframe. The slot script scales that frame
-   so the whole banner, including the button, stays inside the card. */
-.fvds-slot{
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-  margin: 10px 0 12px;
-  overflow: hidden;
-  height: 90px;
-  /* The 600px frame must not set the card's min-content on a phone. */
-  contain: inline-size;
-}
-.fvds-slot > div{
-  width: 600px !important;
-  height: 90px !important;
-  max-width: none !important;
-  transform-origin: top left;
-}
+.sp-banner{display:block;width:100%;max-width:468px;margin:10px auto 12px;min-width:0}
+.sp-banner__link{display:block;width:100%;max-width:100%;min-width:0}
+.sp-banner__img{display:block;width:100%;max-width:100%;height:auto;border:0;border-radius:8px}
 
 /* Minimal footer links keep tidy */
 .footer .footer-links {
@@ -132,9 +114,11 @@ button#theme-toggle[data-mode="auto"] #theme-auto {
 .support-btn--primary:hover{box-shadow:0 10px 22px rgba(0,0,0,.16);transform:translateY(-1px);text-decoration:none}
 .support-btn--primary:active{transform:translateY(0);box-shadow:0 6px 14px rgba(0,0,0,.14)}
 
-.partner-banner{display:flex;justify-content:center;margin:14px 0}
-.partner-banner__link{display:block;width:100%;max-width:970px}
-.partner-banner__img{display:block;width:100%;height:auto;border:0;border-radius:10px}
+.partner-banner{display:block;width:min(468px, 100%);max-width:100%;margin:14px auto;min-width:0}
+.partner-banner__link{display:block;width:100%;max-width:100%;min-width:0}
+.partner-banner__img{display:block;width:100%;max-width:100%;height:auto;border:0;border-radius:8px}
+.post-content .partner-banner__img,
+.post-content .sp-banner__img{margin:0}
 
 /* --- Camera layout polish --- */
 .camera-shell{margin:18px 0}
@@ -184,7 +168,7 @@ button#theme-toggle[data-mode="auto"] #theme-auto {
 
 /* Keep partner banner from stretching beyond the camera block */
 .camera-shell .sp-banner__link,
-.camera-shell .partner-banner__link{max-width:970px}
+.camera-shell .partner-banner__link{max-width:468px}
 
 /* ============================================
    BOLOTNAYA ONLINE - Modern Urban Redesign

@@ -5,6 +5,6 @@ description: "Партнёрский блок и поддержка проект
 
 Если вы хотите поддержать проект как партнёр (логотип + ссылка в блоке под трансляцией) — напишите на [info@bolotnaya.online](mailto:info@bolotnaya.online).
 
-Сейчас партнёр трансляции — FirstVDS:
+Сейчас партнёр трансляции — AVA Hosting:
 
 {{< partner-banner >}}

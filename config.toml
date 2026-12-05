@@ -138,11 +138,11 @@ timeout = "60s"
   yoomoney_url = "https://yoomoney.ru/fundraise/YeyI3ANEDyA.230505"
 
 [params.partner]
-  name = "FirstVDS"
-  client_id = "1168822"
-  div_id = "fvds-partner-banner"
-  width = 600
-  height = 90
+  name = "AVA Hosting"
+  url = "https://my.ava.hosting/aff.php?aff=15996"
+  image = "https://ava.hosting/wp-content/uploads/2024/08/71rplsp-imgur.gif"
+  width = 468
+  height = 60
 
 [params.contact]
   email = "info@bolotnaya.online"
