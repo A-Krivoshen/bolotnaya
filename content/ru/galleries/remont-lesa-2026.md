@@ -1,6 +1,7 @@
 ---
 slug: remont-lesa-2026
 title: Ремонт и леса 2026
+seo_title: "Фото ремонта и лесов 2026 | Bolotnaya Online"
 description: Хроника ремонта по ул. Серафимовича. 8 октября часть лесов сняли, камера снова в эфире.
 translationKey: remont-lesa-2026-gallery
 weight: 6

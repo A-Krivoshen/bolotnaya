@@ -1,6 +1,7 @@
 ---
 slug: remont-lesa-2026
 title: Repair and scaffolding 2026
+seo_title: "Photos of the 2026 repair and scaffolding | Bolotnaya Online"
 description: Chronicle of the works on Ulitsa Serafimovicha. On 8 October part of the scaffold came down and the camera is live again.
 translationKey: remont-lesa-2026-gallery
 weight: 6

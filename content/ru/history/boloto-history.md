@@ -2,6 +2,7 @@
 slug: boloto-history
 translationKey: "history-bolotnaya-square"
 title: Болотная площадь
+seo_title: "История Болотной площади: краткий очерк | Bolotnaya Online"
 description: >-
   История Болотной площади: болото, храм Николы на Берсеневке, канал,
   Дом на набережной, сквер 800-летия, Репин, митинги 2011–2012.

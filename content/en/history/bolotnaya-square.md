@@ -2,6 +2,7 @@
 slug: bolotnaya-history
 translationKey: "history-bolotnaya-square"
 title: Bolotnaya Square
+seo_title: "History of Bolotnaya Square: a short account | Bolotnaya Online"
 description: History of Bolotnaya Square — swamp, Bersenevka church, canal, House on the Embankment, Repin, 2011–2012.
 gallery_slug: bolotnaya-history
 ---

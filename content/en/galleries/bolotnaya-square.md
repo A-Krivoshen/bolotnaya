@@ -1,6 +1,7 @@
 ---
 slug: bolotnaya-square
 title: Bolotnaya Square
+seo_title: "Bolotnaya Square photo gallery | Bolotnaya Online"
 description: Bolotnaya Square and Repin Garden in Moscow
 translationKey: gallery-bolotnaya-square
 weight: 4

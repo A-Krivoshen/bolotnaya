@@ -6,6 +6,7 @@
 {{- $isRu := eq .Site.Language.Lang "ru" -}}
 {{- $siteTitle := .Site.Title -}}
 {{- $pageTitle := .Title | default $siteTitle -}}
+{{- with .Params.seo_title }}{{ $pageTitle = . }}{{ end -}}
 {{- $desc := "" -}}
 {{- with .Description }}{{ $desc = . }}{{ end -}}
 {{- if not $desc }}{{ with .Params.description }}{{ $desc = . }}{{ end }}{{ end -}}

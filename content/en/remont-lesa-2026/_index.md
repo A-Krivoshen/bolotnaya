@@ -1,5 +1,6 @@
 ---
 title: "Repair and scaffolding 2026"
+seo_title: "Repair and scaffolding 2026: chronicle | Bolotnaya Online"
 description: "Since 8 October 2026 the Ulitsa Serafimovicha camera is live again. A week-by-week photo chronicle of the facade scaffold at Bolotnaya, from 2 June."
 summary: "Since 8 October 2026 the Ulitsa Serafimovicha camera is live again: part of the scaffold came down. From 2 June until that day the mesh blocked the view. Capital repair is planned to finish next year."
 translationKey: "remont-lesa-2026"

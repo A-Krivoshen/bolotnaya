@@ -1,6 +1,7 @@
 ---
 slug: bolotnaya-square
 title: Болотная площадь
+seo_title: "Фотогалерея Болотной площади | Bolotnaya Online"
 description: Болотная площадь и Репинский сквер в Москве
 translationKey: gallery-bolotnaya-square
 weight: 4
