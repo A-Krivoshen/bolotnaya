@@ -7,12 +7,12 @@ tags: ["road closures", "central Moscow", "Bolshoy Kamenny Bridge", "Bolshoy Mos
 description: "On the morning of 11 December 2026, the Moscow Department of Transport temporarily closed traffic on a number of streets and bridges in central Moscow, including Bolshoy Kamenny Bridge and Bolshoy Moskvoretsky Bridge toward the centre. At 10:29 and 10:32 Deptrans reported that traffic on all these stretches had reopened."
 summary: "On the morning of 11 December 2026, the Moscow Department of Transport temporarily closed traffic on a number of streets and bridges in central Moscow, including Bolshoy Kamenny Bridge and Bolshoy Moskvoretsky Bridge toward the centre. At 10:29 and 10:32 Deptrans reported that traffic on all these stretches had reopened."
 images:
-  - /images/galleries/Bolotnya_square/2024-07-07-skver-aerial.jpg
+  - /images/posts/perekrytiya-11-12-2026-cam.jpg
 sitemap:
   priority: 0.8
 ---
 
-![Repin Garden on Bolotnaya Square from above, July 2024](/images/galleries/Bolotnya_square/2024-07-07-skver-aerial.jpg)
+![Bolotnaya Square and the garden on 11 December 2026 at 11:43, frame from the camera on Ulitsa Serafimovicha](/images/posts/perekrytiya-11-12-2026-cam.jpg)
 
 On the morning of 11 December 2026, the Moscow Department of Transport (Deptrans) announced in its Deptrans. Operativno channel that traffic was temporarily closed on several stretches in central Moscow. At 09:47 it reported Tverskaya Street near Mokhovaya Street, toward the centre. At 10:01 it added the exit from the outer Third Ring Road (TTK) near the Gagarinsky tunnel onto Leninsky Prospekt, Bolshoy Kamenny Bridge toward the centre, Borovitskaya Square, and Volkhonka and Znamenka toward the centre.
 
