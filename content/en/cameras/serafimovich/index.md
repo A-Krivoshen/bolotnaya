@@ -1,6 +1,6 @@
 ---
-title: "Bolotnaya Square Live Webcam, Moscow — Serafimovicha St"
-seo_title: "Bolotnaya Square Live Webcam, Moscow — Serafimovicha St"
+title: "Bolotnaya Square Live Webcam, Moscow: Serafimovicha St"
+seo_title: "Bolotnaya Square Live Webcam, Moscow: Serafimovicha St"
 translationKey: "camera-serafimovicha"
 description: "Watch Bolotnaya Square in Moscow live: webcam from Ulitsa Serafimovicha over Repin Garden, the Vodootvodny Canal and Luzhkov Bridge."
 image: "/images/cameras/serafimovicha-neopunk.jpg"
@@ -39,7 +39,7 @@ The camera hangs on the facade of the [House on the Embankment](/en/galleries/do
 - **Repin Garden.** In the middle: the paths and the round fountain. In summer there are flower beds and lawns; in winter the fountain is closed and the trees are lit.
 - **Vodootvodny Canal.** On the right runs the canal with its granite embankment. In summer the fountains on the water are on, and river boats and paddleboards pass by.
 - **Maly Kamenny Bridge and the 2026 footbridge.** In the bottom right corner of the frame is Maly Kamenny Bridge over the Vodootvodny Canal. Beneath it, in the canal bed, is the new 2026 footbridge from GES-2 to Repin Garden. You can watch the deck change on the camera. Details and photos are in the [footbridge album](/en/galleries/most-bolotnaya-2026/) and in the note [“Grey facade and a footbridge in the canal”](/en/posts/most-bolotnaya-2026/).
-- **Luzhkov Bridge.** About 300 m further along the canal you can see Luzhkov (Tretyakovsky) Bridge — the pedestrian “lovers’ bridge” with its padlock trees.
+- **Luzhkov Bridge.** About 300 m further along the canal you can see Luzhkov (Tretyakovsky) Bridge: the pedestrian “lovers’ bridge” with its padlock trees.
 - **The street by the garden.** At the bottom of the frame is the road: buses and cars, headlights and street lights at night.
 - **The skyline.** Above the roofs of Zamoskvorechye stands the Kotelnicheskaya Embankment tower. At sunset the sky above it is usually at its best.
 
@@ -62,8 +62,8 @@ Stream time is Moscow time. Video is 1440p at 20 frames per second. If the strea
 
 ## How to get there
 
-Bolotnaya Square lies between the Moskva River and the Vodootvodny Canal, in the Yakimanka district. The nearest metro stations are Tretyakovskaya and Polyanka, a 10–15 minute walk. From the Kremlin side, walk from Borovitskaya or Biblioteka Imeni Lenina across the Bolshoy Kamenny Bridge. The garden is open to walk in, entry is free.
+Bolotnaya Square lies between the Moskva River and the Vodootvodny Canal, in the Yakimanka district. The nearest metro stations are Tretyakovskaya and Polyanka, a 10-15 minute walk. From the Kremlin side, walk from Borovitskaya or Biblioteka Imeni Lenina across the Bolshoy Kamenny Bridge. The garden is open to walk in, entry is free.
 
 ## History and photos
 
-The swamp, the Wine and Salt Court, the Government House, the garden for Moscow's 800th anniversary and the 2011–2012 rallies are all in the [history of Bolotnaya Square](/en/history/). How the square looked over the years is in the [Bolotnaya Square album](/en/galleries/bolotnaya-square/) and in the [history archive](/en/galleries/bolotnaya-history/). Camera and district news is in the [blog](/en/posts/).
+The swamp, the Wine and Salt Court, the Government House, the garden for Moscow's 800th anniversary and the 2011-2012 rallies are all in the [history of Bolotnaya Square](/en/history/). How the square looked over the years is in the [Bolotnaya Square album](/en/galleries/bolotnaya-square/) and in the [history archive](/en/galleries/bolotnaya-history/). Camera and district news is in the [blog](/en/posts/).

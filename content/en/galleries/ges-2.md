@@ -1,7 +1,7 @@
 ---
 slug: ges-2
 title: GES-2
-description: The former power station on Bolotnaya Embankment — the 2019–2021 rebuild, Fischer’s clay, the vault, and 2026 stills including the canal footbridge.
+description: The former power station on Bolotnaya Embankment, the 2019-2021 rebuild, Fischer’s clay, the vault, and 2026 stills including the canal footbridge.
 translationKey: gallery-ges-2
 weight: 5
 images:
@@ -14,17 +14,17 @@ images:
   - src: /images/galleries/ges-2/2021-02-19-chimneys.jpg
     caption: February 2021. Winter, Piano’s blue stacks already up.
   - src: /images/galleries/ges-2/2021-07-29-canal.jpg
-    caption: July 2021. From the canal — the hall, the stacks, the quay almost done.
+    caption: July 2021. From the canal, the hall, the stacks, the quay almost done.
   - src: /images/galleries/ges-2/2021-08-14-clay-crane.jpg
     caption: 14 August 2021. A crane sets Urs Fischer’s Big Clay No. 4.
   - src: /images/galleries/ges-2/2021-08-22-clay.jpg
     caption: 22 August 2021. The sculpture standing on the embankment steps.
   - src: /images/galleries/ges-2/2022-05-02-vault.jpg
-    caption: May 2022. Birch vault on the roof — part of Piano’s scheme.
+    caption: May 2022. Birch vault on the roof, part of Piano’s scheme.
   - src: /images/galleries/ges-2/2022-05-02-clay-steps.jpg
     caption: May 2022. The clay, blue cubes and people on Bolotnaya Embankment.
   - src: /images/galleries/ges-2/2022-06-17-rowers.jpg
-    caption: June 2022. From the canal — stacks, arches and a four on the water.
+    caption: June 2022. From the canal, stacks, arches and a four on the water.
   - src: /images/galleries/ges-2/2022-10-11-sofiyskaya.jpg
     caption: 11 October 2022. Yakimanskaya Embankment on Vodootvodny Canal, from the GES-2 steps.
   - src: /images/galleries/ges-2/2022-10-11-night.jpg
@@ -65,12 +65,12 @@ images:
     caption: December 4, 2026. The GES-2 spire up close, the Vodootvodny Canal with a footbridge and houses on the embankment, fog.
 ---
 
-**GES-2** stands on Bolotnaya Embankment, next to the House on the Embankment — not the square, the neighbouring canal bank.
+**GES-2** stands on Bolotnaya Embankment, next to the House on the Embankment, not the square, the neighbouring canal bank.
 
-A city power station of 1904–1907 (engineer Mikhail Polivanov, facade by Vasily Bashkirov). Rebuilt from 2015 by **Renzo Piano Building Workshop**; on 4 December 2021 it opened as the GES-2 House of Culture (V-A-C Foundation). The blue stacks are the tell.
+A city power station of 1904-1907 (engineer Mikhail Polivanov, facade by Vasily Bashkirov). Rebuilt from 2015 by **Renzo Piano Building Workshop**; on 4 December 2021 it opened as the GES-2 House of Culture (V-A-C Foundation). The blue stacks are the tell.
 
 In August 2021 Urs Fischer’s aluminium **Big Clay No. 4** was assembled on the quay.
 
-Phone stills, 2019–2026. Not every frame from the albums: the rebuild, the clay, the vault, the canal. The hall with visitors from behind is not in the set.
+Phone stills, 2019-2026. Not every frame from the albums: the rebuild, the clay, the vault, the canal. The hall with visitors from behind is not in the set.
 
 In 2026 a [footbridge](/en/galleries/most-bolotnaya-2026/) is going into the canal bed from GES-2 under Maly Kamenny to Repin Garden. It is not the 2024 Balchug bridge.

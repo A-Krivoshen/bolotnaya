@@ -1,7 +1,7 @@
 ---
 slug: most-balchug
 title: Pedestrian bridge to Balchug
-description: Bridge over Vodootvodny Canal — the Balchug spit and the Peter the Great monument to Krymskaya Embankment and Muzeon. Opened 11 July 2024.
+description: Bridge over Vodootvodny Canal, the Balchug spit and the Peter the Great monument to Krymskaya Embankment and Muzeon. Opened 11 July 2024.
 translationKey: gallery-most-balchug
 weight: 5
 images:
@@ -12,7 +12,7 @@ images:
   - src: /images/galleries/most-balchug/2025-10-20-peter-cranes.jpg
     caption: 20 October 2025. Maly Kamenny; behind it the 2024 pedestrian bridge, Peter the Great and cranes on the spit.
   - src: /images/galleries/most-balchug/2026-05-15-s-mosta.jpg
-    caption: May 2026. From the bridge along the canal — Krasny Oktyabr and GES-2.
+    caption: May 2026. From the bridge along the canal, Krasny Oktyabr and GES-2.
 ---
 
 On 11 July 2024 a pedestrian bridge opened across the Vodootvodny Canal: the **Balchug spit** (Bolotnaya Embankment, the Peter the Great monument) to **Krymskaya and Yakimanskaya embankments**, toward Muzeon.

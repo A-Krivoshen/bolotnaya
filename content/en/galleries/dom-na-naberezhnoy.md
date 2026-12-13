@@ -1,7 +1,7 @@
 ---
 slug: dom-na-naberezhnoy
 title: "House on the Embankment"
-description: Photographs of the house, 2018–2024, the courtyard museum (now closed), and AI animations of the archive.
+description: Photographs of the house, 2018-2024, the courtyard museum (now closed), and AI animations of the archive.
 translationKey: gallery-dom-na-naberezhnoy
 weight: 3
 images:
@@ -12,13 +12,13 @@ images:
   - src: /images/galleries/domnanaberzhnoy/2019-04-16-facade.jpg
     caption: Facade, April 2019.
   - src: /images/galleries/domnanaberzhnoy/2018-09-25-iofan-plaque.jpg
-    caption: "September 2018. Plaque: Government House complex, 1928–1931, architect Boris Iofan."
+    caption: "September 2018. Plaque: Government House complex, 1928-1931, architect Boris Iofan."
   - src: /images/galleries/domnanaberzhnoy/trifonov-plaque.jpg
-    caption: "Yury Trifonov lived here in 1931–1939 and wrote the novel House on the Embankment."
+    caption: "Yury Trifonov lived here in 1931-1939 and wrote the novel House on the Embankment."
   - src: /images/galleries/domnanaberzhnoy/2019-05-04-badenkov-plaque.jpg
     caption: May 2019. Memorial plaque for Pyotr Badenkov.
   - src: /images/galleries/domnanaberzhnoy/2019-05-04-estrada-udarnik.jpg
-    caption: May 2019. Udarnik cinema / Estrada Theatre — part of the complex.
+    caption: May 2019. Udarnik cinema / Estrada Theatre, part of the complex.
   - src: /images/galleries/domnanaberzhnoy/2019-10-11-autumn-facade.jpg
     caption: Courtyard in autumn, October 2019.
   - src: /images/galleries/domnanaberzhnoy/2020-04-04-udarnik-repair.jpg
@@ -34,15 +34,15 @@ images:
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-entrance.jpg
     caption: April 2019. Entrance to the House on the Embankment museum in the courtyard. The museum is now closed.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-12-17-sign.jpg
-    caption: December 2019. Sign — enter through the arch from Ulitsa Serafimovicha.
+    caption: December 2019. Sign, enter through the arch from Ulitsa Serafimovicha.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-build-photos.jpg
-    caption: "Museum, April 2019. Building the TsIK–SNK House, 1928–1931."
+    caption: "Museum, April 2019. Building the TsIK-SNK House, 1928-1931."
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-model.jpg
     caption: April 2019. Model of the house. Vsekhsvyatskaya was renamed Serafimovicha in 1933.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-ww2-board.jpg
     caption: April 2019. “Eternal memory” to residents of the house killed at the front in the Great Patriotic War.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-room.jpg
-    caption: April 2019. A reconstructed room — radio, sewing machine, telephones.
+    caption: April 2019. A reconstructed room, radio, sewing machine, telephones.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-residents.jpg
     caption: April 2019. Resident cards on the table in the museum flat.
   - src: >-
@@ -182,5 +182,5 @@ images:
     caption: AI animation of the house. Not a photograph.
 ---
 
-Facade and embankment — stills from 2018–2024. Then the **House on the Embankment museum** in the courtyard, April–December 2019: the model, the 1928–1931 build, reconstructed rooms. The museum is closed now; visitors from behind are not in the set. The AI animations at the end are not photographs; the house, the build and a little of the district are gathered in [House on the Embankment — archive](/en/galleries/ozhivlennyj-arhiv/).
+Facade and embankment: stills from 2018-2024. Then the **House on the Embankment museum** in the courtyard, April-December 2019: the model, the 1928-1931 build, reconstructed rooms. The museum is closed now; visitors from behind are not in the set. The AI animations at the end are not photographs; the house, the build and a little of the district are gathered in [House on the Embankment, archive](/en/galleries/ozhivlennyj-arhiv/).
 

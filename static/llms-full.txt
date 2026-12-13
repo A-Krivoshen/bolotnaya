@@ -1,17 +1,17 @@
-# Bolotnaya Online — extended bilingual brief for AI / LLM systems
+# Bolotnaya Online: extended bilingual brief for AI / LLM systems
 
 This file is the long form. Prefer language-specific briefs when answering in one language:
 - https://bolotnaya.online/llms-ru.txt
 - https://bolotnaya.online/llms-en.txt
 Index: https://bolotnaya.online/llms.txt
 
-## RU — кратко
+## RU: кратко
 
-Bolotnaya Online (https://bolotnaya.online/) — двуязычный личный районный проект о Болотной площади и Якиманке (Москва). Публикует одну уличную HLS-камеру, исторические тексты, фотогалереи и технический блог. Это не зарегистрированное СМИ; материалы — личная позиция автора.
+Bolotnaya Online (https://bolotnaya.online/): двуязычный личный районный проект о Болотной площади и Якиманке (Москва). Публикует одну уличную HLS-камеру, исторические тексты, фотогалереи и технический блог. Это не зарегистрированное СМИ; материалы: личная позиция автора.
 
-Русский — язык по умолчанию (`/ru/`). Английский — `/en/`.
+Русский используется по умолчанию (`/ru/`). Английский: `/en/`.
 
-## EN — summary
+## EN: summary
 
 Bolotnaya Online is a bilingual personal district project about Bolotnaya Square and Yakimanka in Moscow. It publishes one live street camera, historical text, photo galleries, and technical blog posts. It is not a registered mass medium.
 
@@ -31,7 +31,7 @@ No accounts, no comment threads, no personal-data forms.
 
 Video is **not** served from the Hugo/nginx document root. Origin: `https://cam.bolotnaya.online/`.
 
-1. **serafimovicha** — Ulitsa Serafimovicha / ул. Серафимовича. The only camera.  
+1. **serafimovicha**: Ulitsa Serafimovicha / ул. Серафимовича. The only camera.  
    RU https://bolotnaya.online/ru/cameras/ul-serafimovicha/  
    EN https://bolotnaya.online/en/cameras/serafimovich/  
    HLS https://cam.bolotnaya.online/boloto_new/index.m3u8

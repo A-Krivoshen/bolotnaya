@@ -1,4 +1,4 @@
-/* Bolotnaya weather widget — Open-Meteo, met.no fallback. Vanilla ES2017, no external links. v2 */
+/* Bolotnaya weather widget, Open-Meteo, met.no fallback. Vanilla ES2017, no external links. v2 */
 (function () {
   'use strict';
   if (window.__bolotnayaWeather) return;
@@ -71,7 +71,7 @@
     snowshowers: 85,
     heavysnowshowers: 86
   };
-  // Higher number wins when picking a day's icon from 09:00–21:00 MSK.
+  // Higher number wins when picking a day's icon from 09:00-21:00 MSK.
   var WEIGHT = {
     0: 0, 1: 1, 2: 2, 3: 3, 45: 4,
     61: 10, 63: 12, 65: 14,
@@ -90,9 +90,9 @@
     en: { feels: 'feels like', wind: 'wind', ms: 'm/s', today: 'Today' }
   };
 
-  function wmo(code) { return WMO[code] || ['—', '—', '🌡️', '🌡️']; }
+  function wmo(code) { return WMO[code] || ['-', '-', '🌡️', '🌡️']; }
   function deg(v) {
-    if (typeof v !== 'number' || isNaN(v)) return '—';
+    if (typeof v !== 'number' || isNaN(v)) return '-';
     var r = Math.round(v);
     if (r === 0) r = 0; // avoid -0
     return (r > 0 ? '+' : r < 0 ? '−' : '') + Math.abs(r) + '°';
@@ -358,7 +358,7 @@
       writeCache(d);
       each(function (r) { render(r, d); });
     }).catch(function () {
-      // A failed fetch must not replace a shown forecast with "—".
+      // A failed fetch must not replace a shown forecast with "-".
     });
   }
 

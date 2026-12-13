@@ -1,12 +1,12 @@
 ---
 slug: nikola-bersenevka
 title: Храм Николы на Берсеневке
-description: Храм святителя Николы на Берсеневке и палаты Аверкия Кириллова — XVII век, у Дома на набережной.
+description: Храм святителя Николы на Берсеневке и палаты Аверкия Кириллова, XVII век, у Дома на набережной.
 translationKey: gallery-nikola-bersenevka
 weight: 2
 images:
   - src: /images/galleries/history/bersenevka/church-porch.jpg
-    caption: Крыльцо и кокошники храма. Камень 1656–1657, снимок 2023.
+    caption: Крыльцо и кокошники храма. Камень 1656-1657, снимок 2023.
   - src: /images/galleries/history/bersenevka/church-kokoshniki.jpg
     caption: Кокошники и главы.
   - src: /images/galleries/history/bersenevka/church-windows.jpg
@@ -22,7 +22,7 @@ images:
   - src: /images/galleries/history/bersenevka/kirillov-arcade.jpg
     caption: Аркада палат, узорочье XVII века.
   - src: /images/galleries/history/bersenevka/kirillov-detail.jpg
-    caption: Деталь палат — бочка и белокаменные колонки.
+    caption: Деталь палат, бочка и белокаменные колонки.
   - src: /images/galleries/history/bersenevka/wooden-belfry.jpg
     caption: Деревянная звонница во дворе.
   - src: /images/galleries/history/bersenevka/saints-fresco.jpg

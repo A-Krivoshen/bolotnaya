@@ -349,7 +349,7 @@ p, .home-lead, body {
   font-weight: 600;
 }
 
-/* Theme toggle + lang — larger touch targets */
+/* Theme toggle + lang, larger touch targets */
 .header .logo-switches button,
 .header .lang-switch a {
   display: inline-flex;
@@ -1889,7 +1889,7 @@ body {
   }
 }
 
-/* Blog list cards — no fixed min column that overflows 320–360px phones */
+/* Blog list cards, no fixed min column that overflows 320-360px phones */
 .posts-list-grid,
 .blog-list-grid {
   display: grid;
@@ -1997,7 +1997,7 @@ body {
 }
 
 /* =========================================================
-   2026 SIMPLE UX — clean, fast, mega-convenient
+   2026 SIMPLE UX, clean, fast, mega-convenient
    ========================================================= */
 
 :root {
@@ -2121,7 +2121,7 @@ body {
   transform: translateY(-1px);
 }
 
-/* Offline badges — honest status */
+/* Offline badges, honest status */
 .camera-preview__badge--offline,
 .badge--offline,
 .badge.badge--offline {
@@ -2237,7 +2237,7 @@ body {
 }
 
 .faq-item[open] summary::after {
-  content: "–";
+  content: "-";
 }
 
 .faq-item p {
@@ -2247,7 +2247,7 @@ body {
   line-height: 1.55;
 }
 
-/* Cards / buttons — calmer */
+/* Cards / buttons, calmer */
 .camera-preview,
 .card,
 .post-teaser,
@@ -2402,7 +2402,7 @@ summary:focus-visible,
   color: #facc15;
 }
 
-/* Nested main.container inside #main-content — avoid double padding stacking issues */
+/* Nested main.container inside #main-content, avoid double padding stacking issues */
 .main > .container,
 .main > main.container {
   max-width: 100%;
@@ -3395,7 +3395,7 @@ h2,
 
 /* Footer alignment fix (2026-10-19). PaperMod's footer.css sets text-align:center and
    border-bottom on every .footer a, so the brand block and column titles were centred
-   while links were left-aligned and underlined — the footer looked crooked. The footer
+   while links were left-aligned and underlined, the footer looked crooked. The footer
    box (1180px) also did not match the 1200px content container (1136px inner).
    Now: same 1200px box and side padding as .main, everything left-aligned, no theme
    borders, four even columns (brand + 3 link columns). */

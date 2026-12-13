@@ -1,4 +1,4 @@
-# Bolotnaya Online — brief for AI agents (English)
+# Bolotnaya Online: brief for AI agents (English)
 
 > Independent bilingual open-source site about Bolotnaya Square and the Yakimanka district in Moscow: one public HLS street camera, history, photo galleries, and a personal blog. Not a mass-media outlet and not an official city website.
 
@@ -71,7 +71,7 @@ Take live status from the camera page. Do not decide it by requesting the HLS fi
 - Guaranteed 24/7 camera uptime.
 - A newsroom, journalists, or a registered media outlet.
 - User accounts or collected personal data (there are none).
-- That this static host originates the video — streams live on `cam.bolotnaya.online`.
+- That this static host originates the video, streams live on `cam.bolotnaya.online`.
 
 ## Public stack
 

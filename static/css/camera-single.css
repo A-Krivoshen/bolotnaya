@@ -318,13 +318,13 @@
   }
 }
 
-/* Weather widget — styles in /css/weather.css */
+/* Weather widget, styles in /css/weather.css */
 .camera-page .weather-widget {
   margin: 0;
   max-width: 100%;
 }
 
-/* Adblock notice — readable on small screens */
+/* Adblock notice, readable on small screens */
 #adblock-message[hidden] {
   display: none !important;
 }
@@ -371,7 +371,7 @@
    Before: .main capped at 1080px (bolotnaya.css "Camera catalog"), the whole
    player block sat inside .post-content (820px), header 720px, text 62ch (~580px).
    Now: main 1200px like other sections, player + map use the full container,
-   text under the player is 820px — the same column as .history-page .prose. */
+   text under the player is 820px, the same column as .history-page .prose. */
 body:has(.camera-page) .main {
   max-width: 1200px;
 }

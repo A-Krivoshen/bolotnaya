@@ -11,8 +11,8 @@ const MEDIA_ROOT = "images/galleries";
 
 /**
  * Абсолютная ссылка для превью:
- * - если ты открыл админку через 4001 (Tina dev server) — превью берём с 1313 (Hugo)
- * - если ты уже в 1313 — ничего не меняем
+ * - если ты открыл админку через 4001 (Tina dev server), превью берём с 1313 (Hugo)
+ * - если ты уже в 1313, ничего не меняем
  */
 function absPreview(p?: string) {
   if (!p) return "";
@@ -24,7 +24,7 @@ function absPreview(p?: string) {
     .replace(/^\/admin\/images\/galleries/i, `/${MEDIA_ROOT}`)
     .replace(/^\/images\/galleries\/images\/galleries/i, `/${MEDIA_ROOT}`);
 
-  // В браузере можно собрать origin; в Node — просто вернём относительный путь
+  // В браузере можно собрать origin; в Node, просто вернём относительный путь
   if (typeof window === "undefined") return fixed;
 
   const o = window.location.origin || "";

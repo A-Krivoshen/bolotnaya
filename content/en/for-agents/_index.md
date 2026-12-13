@@ -35,7 +35,7 @@ Default language is Russian (`/ru/`). This English page: stay on `/en/`. Russian
 
 Video is served by a **different host**: `https://cam.bolotnaya.online/`. This host (`bolotnaya.online`) is Hugo static files only.
 
-One camera: Ulitsa Serafimovicha — page [/en/cameras/serafimovich/](/en/cameras/serafimovich/), stream `https://cam.bolotnaya.online/boloto_new/index.m3u8`.
+One camera: Ulitsa Serafimovicha, page [/en/cameras/serafimovich/](/en/cameras/serafimovich/), stream `https://cam.bolotnaya.online/boloto_new/index.m3u8`.
 
 The stream plays from the camera page. The frame shows the square, the canal, and the new footbridge under Maly Kamenny (Vodootvodny Canal bed, from GES-2 toward Repin Garden; not the Balchug bridge). Footbridge gallery: [/en/galleries/most-bolotnaya-2026/](/en/galleries/most-bolotnaya-2026/). Card: [/images/cameras/serafimovicha-neopunk.jpg](/images/cameras/serafimovicha-neopunk.jpg).
 

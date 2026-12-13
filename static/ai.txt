@@ -1,4 +1,4 @@
-# Bolotnaya Online — AI discovery
+# Bolotnaya Online: AI discovery
 llms: https://bolotnaya.online/llms.txt
 llms-ru: https://bolotnaya.online/llms-ru.txt
 llms-en: https://bolotnaya.online/llms-en.txt

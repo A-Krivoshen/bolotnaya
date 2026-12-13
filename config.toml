@@ -1,7 +1,7 @@
 baseURL = "https://bolotnaya.online/"
 defaultContentLanguage = "ru"
 defaultContentLanguageInSubdir = true
-title = "Bolotnaya Online — Болотная: Якиманка"
+title = "Bolotnaya Online, Болотная: Якиманка"
 theme = "PaperMod"
 enableRobotsTXT = false # static/robots.txt is the source of truth
 enableGitInfo = true # sitemap <lastmod> from the last commit of each content file
@@ -43,7 +43,7 @@ timeout = "60s"
     locale = "ru-RU"
     contentDir = "content/ru"
     weight = 1
-    title = "Bolotnaya Online — Болотная: Якиманка"
+    title = "Bolotnaya Online, Болотная: Якиманка"
     [languages.ru.params]
       description = "Вебкамера Болотной площади онлайн с ул. Серафимовича: площадь, канал и мостик. История и фото Якиманки."
       keywords = ["Болотная площадь", "вебкамера Болотной площади", "онлайн камера Болотная", "Якиманка", "камера Болотная", "Серафимовича", "Москва"]
@@ -73,7 +73,7 @@ timeout = "60s"
     locale = "en-US"
     contentDir = "content/en"
     weight = 2
-    title = "Bolotnaya Online — Yakimanka camera & history"
+    title = "Bolotnaya Online: Yakimanka camera & history"
     [languages.en.params]
       description = "Live webcam of Bolotnaya Square from Ulitsa Serafimovicha: the square, the canal and the footbridge. History and photos of Yakimanka."
       keywords = ["Bolotnaya Square", "Bolotnaya Square webcam", "live camera Bolotnaya", "Yakimanka", "Moscow", "Serafimovicha"]
@@ -105,7 +105,7 @@ timeout = "60s"
   images = ["/images/cameras/serafimovicha-neopunk.jpg"]
   mainSections = ["cameras", "posts", "history", "galleries"]
   DateFormat = "02.01.2006"
-  defaultTheme = "auto" # auto = light 07:00–21:00, dark nights; local clock, not OS
+  defaultTheme = "auto" # auto = light 07:00-21:00, dark nights; local clock, not OS
   disableThemeToggle = false
   camerasOffline = false
   # Antiblock wall on the camera page («Отключите блокировщик рекламы»).

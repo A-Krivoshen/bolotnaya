@@ -23,13 +23,13 @@ Below is the “Serafimovicha repair” album, June through 8 October: scaffold,
 
 ## What the weeks show
 
-**Early June.** Scaffolding is already up. On 13 June the square is visible from the camera spot only through the mesh — that is why the streams are offline, not some abstract “maintenance”.
+**Early June.** Scaffolding is already up. On 13 June the square is visible from the camera spot only through the mesh, that is why the streams are offline, not some abstract “maintenance”.
 
 **July.** Old paint is stripped, a hoist hangs on the facade. On 19 July a crane sits by neighbouring works; there is a short clip from the road. By the end of the month the building is fully netted from the square.
 
-**August.** On the 8th a giant hard hat for the 70th Builder's Day floats on the canal — accidental, and on-theme. By the 15th a new white facade is up, windows still in film. On the 18th part of the wall is already grey, people work from a cradle. On the 24th a wrapped unit comes off the facade; by the 26th the cradle sits on the grey wall.
+**August.** On the 8th a giant hard hat for the 70th Builder's Day floats on the canal, accidental, and on-theme. By the 15th a new white facade is up, windows still in film. On the 18th part of the wall is already grey, people work from a cradle. On the 24th a wrapped unit comes off the facade; by the 26th the cradle sits on the grey wall.
 
-**September.** By the 4th the middle facade from the square is already grey, scaffold left at the edges. On the 9th the windows are without film. On the 2nd “Moscow 879” flags stand by Udarnik. On the 7th the GES-2 steps look onto a [new footbridge in the canal](/en/galleries/most-bolotnaya-2026/) — toward Maly Kamenny and Repin Garden; that is a different worksite, not the facade.
+**September.** By the 4th the middle facade from the square is already grey, scaffold left at the edges. On the 9th the windows are without film. On the 2nd “Moscow 879” flags stand by Udarnik. On the 7th the GES-2 steps look onto a [new footbridge in the canal](/en/galleries/most-bolotnaya-2026/), toward Maly Kamenny and Repin Garden; that is a different worksite, not the facade.
 
 **October.** On the 2nd a hoist stands on the grey facade, part of the scaffold still in mesh. On the 3rd a crane is by the house: a cradle on the boom above the roof, and a dome in mesh beside it. On the 8th part of the scaffold came down: the grey facade is open, and the camera shows the street again.
 

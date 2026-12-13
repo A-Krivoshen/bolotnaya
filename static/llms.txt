@@ -4,8 +4,8 @@
 
 Choose a language-specific brief first:
 
-- [Русский — полный бриф для агентов](https://bolotnaya.online/llms-ru.txt)
-- [English — full agent brief](https://bolotnaya.online/llms-en.txt)
+- [Русский: полный бриф для агентов](https://bolotnaya.online/llms-ru.txt)
+- [English: full agent brief](https://bolotnaya.online/llms-en.txt)
 - [Human-readable RU page](https://bolotnaya.online/ru/for-agents/)
 - [Human-readable EN page](https://bolotnaya.online/en/for-agents/)
 - [Extended bilingual brief](https://bolotnaya.online/llms-full.txt)

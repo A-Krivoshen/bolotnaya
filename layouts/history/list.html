@@ -10,9 +10,9 @@
 
   <p class="history-info">
     {{ if $isRu }}
-      Москва, Якиманка: болото, храм на Берсеневке, Дом на набережной, ГЭС-2, сквер 800-летия, Репин, 2011–2012, леса и мостик 2026.
+      Москва, Якиманка: болото, храм на Берсеневке, Дом на набережной, ГЭС-2, сквер 800-летия, Репин, 2011-2012, леса и мостик 2026.
     {{ else }}
-      Moscow, Yakimanka: the swamp, Bersenevka church, House on the Embankment, GES-2, the 800th-anniversary garden, Repin, 2011–2012, scaffolding and the 2026 footbridge.
+      Moscow, Yakimanka: the swamp, Bersenevka church, House on the Embankment, GES-2, the 800th-anniversary garden, Repin, 2011-2012, scaffolding and the 2026 footbridge.
     {{ end }}
   </p>
 
@@ -50,7 +50,7 @@
   {{ with .Params.now }}
   <section class="history-now" aria-labelledby="history-now-title">
     <h2 id="history-now-title" class="history-section-title">{{ if $isRu }}Сейчас{{ else }}Now{{ end }}</h2>
-    <p class="muted">{{ if $isRu }}Живые кадры 2019–2026. Не архив и не ИИ. Полные альбомы — ниже.{{ else }}Stills, 2019–2026. Not archive and not AI. Full albums below.{{ end }}</p>
+    <p class="muted">{{ if $isRu }}Живые кадры 2019-2026. Не архив и не ИИ. Полные альбомы ниже.{{ else }}Stills, 2019-2026. Not archive and not AI. Full albums below.{{ end }}</p>
     <div class="history-now__grid">
       {{ range . }}
         <figure class="history-now__card">
@@ -67,7 +67,7 @@
   {{ with .Params.reconstructions }}
   <section class="history-recon" aria-labelledby="history-recon-title">
     <h2 id="history-recon-title">{{ if $isRu }}Как выглядело: 1800 / 1930 / 1980{{ else }}How it looked: 1800 / 1930 / 1980{{ end }}</h2>
-    <p class="muted">{{ if $isRu }}ИИ. Два кадра — раскраска архива, один — реконструкция. Не фотографии эпохи.{{ else }}AI. Two frames are colourised archive shots; one is a reconstruction. Not period photographs.{{ end }}</p>
+    <p class="muted">{{ if $isRu }}ИИ. Два кадра раскрашены по архивным снимкам, один реконструкция. Не фотографии эпохи.{{ else }}AI. Two frames are colourised archive shots; one is a reconstruction. Not period photographs.{{ end }}</p>
     <div class="history-recon__grid">
       {{ range . }}
         <figure class="history-recon__card">
@@ -149,19 +149,19 @@
       {{- with $house }}
         <a class="history-albums__card" href="{{ .RelPermalink }}">
           <strong>{{ .Title }}</strong>
-          <span>{{ if $isRu }}Живые фото 2018–2024, закрытый музей во дворе и ИИ-анимации дома.{{ else }}Photographs 2018–2024, the closed courtyard museum, and AI animations of the house.{{ end }}</span>
+          <span>{{ if $isRu }}Живые фото 2018-2024, закрытый музей во дворе и ИИ-анимации дома.{{ else }}Photographs 2018-2024, the closed courtyard museum, and AI animations of the house.{{ end }}</span>
         </a>
       {{- end }}
       {{- with $square }}
         <a class="history-albums__card" href="{{ .RelPermalink }}">
           <strong>{{ .Title }}</strong>
-          <span>{{ if $isRu }}Сквер, фонтан, канал, Репин — как площадь выглядит сейчас.{{ else }}The garden, fountain, canal and Repin as the square looks now.{{ end }}</span>
+          <span>{{ if $isRu }}Сквер, фонтан, канал, Репин: как площадь выглядит сейчас.{{ else }}The garden, fountain, canal and Repin as the square looks now.{{ end }}</span>
         </a>
       {{- end }}
       {{- with $ges }}
         <a class="history-albums__card" href="{{ .RelPermalink }}">
           <strong>{{ .Title }}</strong>
-          <span>{{ if $isRu }}Стройка 2019–2021, глина Фишера, свод и кадры июня 2026.{{ else }}The 2019–2021 rebuild, Fischer’s clay, the vault, and June 2026 stills.{{ end }}</span>
+          <span>{{ if $isRu }}Стройка 2019-2021, глина Фишера, свод и кадры июня 2026.{{ else }}The 2019-2021 rebuild, Fischer’s clay, the vault, and June 2026 stills.{{ end }}</span>
         </a>
       {{- end }}
       {{- with $bridge }}

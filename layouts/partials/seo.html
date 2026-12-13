@@ -118,7 +118,7 @@
 <meta name="twitter:description" content="{{ $desc | plainify | htmlUnescape | truncate 200 }}">
 <meta name="twitter:image" content="{{ $ogImageAbs }}">
 
-{{/* AI discovery — bilingual */}}
+{{/* AI discovery: bilingual */}}
 <link rel="alternate" type="text/plain" href="{{ "llms.txt" | absURL }}" title="llms.txt">
 <link rel="alternate" type="text/plain" href="{{ "llms-ru.txt" | absURL }}" title="llms.txt (ru)">
 <link rel="alternate" type="text/plain" href="{{ "llms-en.txt" | absURL }}" title="llms.txt (en)">
@@ -288,7 +288,7 @@
 <script type="application/ld+json">{{ $pageFaq | jsonify | safeJS }}</script>
 {{- end -}}
 
-{{/* Home FAQ — helps search + AI Q&A surfaces */}}
+{{/* Home FAQ: helps search + AI Q&A surfaces */}}
 {{- if .IsHome -}}
   {{- $faq := dict
     "@context" "https://schema.org"
@@ -323,7 +323,7 @@
         "name" (cond $isRu "Есть английская версия?" "Is there a Russian version?")
         "acceptedAnswer" (dict
           "@type" "Answer"
-          "text" (cond $isRu "Да — переключатель языка в шапке (Ru / En)." "Yes — use the language switch in the header (Ru / En). The default locale is Russian.")
+          "text" (cond $isRu "Да, переключатель языка в шапке (Ru / En)." "Yes, use the language switch in the header (Ru / En). The default locale is Russian.")
         )
       )
     )

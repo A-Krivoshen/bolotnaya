@@ -1,6 +1,6 @@
 openapi: 3.1.0
 info:
-  title: Bolotnaya Online — public pages and JSON cards
+  title: "Bolotnaya Online: public pages and JSON cards"
   version: "2026-10-08"
   summary: Static bilingual district site. One Serafimovicha camera is live. No write API.
   contact:

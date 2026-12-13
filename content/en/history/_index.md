@@ -1,15 +1,15 @@
 ---
-summary: From swamp to the 800th-anniversary garden — a Bolotnaya timeline and stills, 2019–2026
-slug: History of Bolotnaya Square — From Moscow Swamp to Cultural Landmark
+summary: From swamp to the 800th-anniversary garden, a Bolotnaya timeline and stills, 2019-2026
+slug: History of Bolotnaya Square, From Moscow Swamp to Cultural Landmark
 title: History
 aliases:
   - /news/
-description: "History of Bolotnaya Square: the swamp, St Nicholas on Bersenevka, the canal, House on the Embankment, GES-2, the 800th-anniversary garden, the Repin monument, the 2011–2012 rallies, scaffolding and the 2026 canal footbridge."
+description: "History of Bolotnaya Square: the swamp, St Nicholas on Bersenevka, the canal, House on the Embankment, GES-2, the 800th-anniversary garden, the Repin monument, the 2011-2012 rallies, scaffolding and the 2026 canal footbridge."
 gallery_slug: bolotnaya-history
 images:
   - /images/galleries/history/reconstruct-1800.jpg
 timeline:
-  - year: "11th–14th c."
+  - year: "11th-14th c."
     title: The swamp
     text: A floodplain on the right bank of the Moskva. The name Boloto (“marsh”) is recorded from the 14th century.
     image: /images/galleries/history/kremlin-zamoskvorechye-color.jpg
@@ -30,19 +30,19 @@ timeline:
   - year: "19th c."
     title: Market square
     text: Warehouses, sheds, merchant houses. A riverside market, not a ceremonial plaza.
-  - year: "1927–1931"
+  - year: "1927-1931"
     title: House on the Embankment
     text: Government House, architect Boris Iofan, on the site of the Wine and Salt Court, opposite the Kremlin.
     image: /images/galleries/history/9Q_C_Aqel-c.jpg
     caption: Vodootvodny Canal before the granite. View of the House on the Embankment.
-  - year: "1947–1958"
+  - year: "1947-1958"
     title: 800th-anniversary garden and Repin
-    text: Autumn 1947 — Vitaly Dolganov’s garden for Moscow’s 800th anniversary. 1948 — the fountain. 29 September 1958 — Repin monument by Matvey Manizer and Igor Rozhin.
+    text: Autumn 1947, Vitaly Dolganov’s garden for Moscow’s 800th anniversary. 1948, the fountain. 29 September 1958, Repin monument by Matvey Manizer and Igor Rozhin.
     image: /images/galleries/history/fountain-1948-repin-square.jpg
     caption: The Repin fountain, 1950s. The garden already grown in.
-  - year: "2011–2012"
+  - year: "2011-2012"
     title: The rallies
-    text: 10 December 2011 — one of Moscow’s largest rallies since the 1990s. 6 May 2012 — the March of Millions.
+    text: 10 December 2011, one of Moscow’s largest rallies since the 1990s. 6 May 2012, the March of Millions.
   - year: "2019"
     title: Museum in the courtyard
     text: Entrance to the House on the Embankment museum from Serafimovicha. The museum is closed now; April 2019 stills remain.
@@ -55,7 +55,7 @@ timeline:
     caption: 14 August 2021. A crane sets Big Clay No. 4.
   - year: "2024"
     title: Pedestrian bridge to Balchug
-    text: On 11 July a bridge opened across Vodootvodny Canal — the island spit (Peter the Great) to Krymskaya Embankment and Muzeon. 58 m. Not the square.
+    text: On 11 July a bridge opened across Vodootvodny Canal, the island spit (Peter the Great) to Krymskaya Embankment and Muzeon. 58 m. Not the square.
     image: /images/galleries/most-balchug/2024-07-11-otkrytie.jpg
     caption: 11 July 2024. Opening day.
   - year: "2025"
@@ -95,7 +95,7 @@ now:
   - src: /images/galleries/Bolotnya_square/2026-02-21-ice.jpg
     caption: 21 February 2026. Sofiyskaya Embankment, ice on the Moskva, an excavator on a barge.
   - src: /images/galleries/most-balchug/2026-05-15-s-mosta.jpg
-    caption: May 2026. From the bridge along the canal — Krasny Oktyabr and GES-2.
+    caption: May 2026. From the bridge along the canal, Krasny Oktyabr and GES-2.
   - src: /images/galleries/ges-2/2026-06-20-river-works.jpg
     caption: 20 June 2026. Works under Maly Kamenny Bridge, seen from GES-2.
   - src: /images/galleries/ges-2/2026-06-20-facade.jpg
@@ -123,7 +123,7 @@ reconstructions:
 
 Bolotnaya Square is the low bank opposite the Kremlin, in Yakimanka. The name is older than the square: there really was a **swamp**.
 
-The timeline below follows sources that can be checked, with stills from 2019–2026. The three “how it looked” frames are AI: two are colourisations of archival photos, one is a reconstruction around 1800. They are not documents. Animated old photographs of the House on the Embankment and a little of Yakimanka are in [House on the Embankment — archive](/en/galleries/ozhivlennyj-arhiv/).
+The timeline below follows sources that can be checked, with stills from 2019-2026. The three “how it looked” frames are AI: two are colourisations of archival photos, one is a reconstruction around 1800. They are not documents. Animated old photographs of the House on the Embankment and a little of Yakimanka are in [House on the Embankment, archive](/en/galleries/ozhivlennyj-arhiv/).
 
 ## The swamp
 
@@ -131,11 +131,11 @@ In the 11th century this was floodplain and marsh; the Volotskaya road ran along
 
 ## Churches
 
-Next to the square stands the **Church of St Nicholas on Bersenevka** (main altar of the Trinity): a stone church of 1656–1657, in one ensemble with the chambers of dyak Averkii Kirillov. Uzorochye, kokoshniki, a working parish again. Photographs of the church are in a [separate album](/en/galleries/nikola-bersenevka/).
+Next to the square stands the **Church of St Nicholas on Bersenevka** (main altar of the Trinity): a stone church of 1656-1657, in one ensemble with the chambers of dyak Averkii Kirillov. Uzorochye, kokoshniki, a working parish again. Photographs of the church are in a [separate album](/en/galleries/nikola-bersenevka/).
 
 ## House on the Embankment
 
-In 1927 a commission chose Bersenevka opposite the Kremlin. By **1931** the Government House stood on the Wine and Salt Court — **architect Boris Iofan**, 12 storeys, apartments for the Soviet elite. In the 1920s the square was still a market of warehouses and apple carts. A planned central market tower was never built. A museum sat in the courtyard (entrance from Serafimovicha); it is closed now. Stills from 2019 remain in the [House on the Embankment](/en/galleries/dom-na-naberezhnoy/) album.
+In 1927 a commission chose Bersenevka opposite the Kremlin. By **1931** the Government House stood on the Wine and Salt Court, **architect Boris Iofan**, 12 storeys, apartments for the Soviet elite. In the 1920s the square was still a market of warehouses and apple carts. A planned central market tower was never built. A museum sat in the courtyard (entrance from Serafimovicha); it is closed now. Stills from 2019 remain in the [House on the Embankment](/en/galleries/dom-na-naberezhnoy/) album.
 
 ## 800th-anniversary garden and Repin
 
@@ -143,20 +143,20 @@ In autumn **1947**, for Moscow’s 800th anniversary, **Vitaly Dolganov** laid o
 
 In 2001 Mikhail Shemyakin’s group *Children Are the Victims of Adult Vices* was unveiled in the garden.
 
-## 2011–2012
+## 2011-2012
 
-On 10 December 2011 an opposition rally filled the square — one of Moscow’s largest since the 1990s (estimates in the tens of thousands). On 6 May 2012 came the March of Millions, then the Bolotnaya case. That is part of the place, not a news flash.
+On 10 December 2011 an opposition rally filled the square, one of Moscow’s largest since the 1990s (estimates in the tens of thousands). On 6 May 2012 came the March of Millions, then the Bolotnaya case. That is part of the place, not a news flash.
 
 ## Festivals
 
-Since the 2010s the garden has been a city stage: holidays, a rink, Day of the City, temporary fairs. Not an official culture centre and not a municipal portal — a square people walk into.
+Since the 2010s the garden has been a city stage: holidays, a rink, Day of the City, temporary fairs. Not an official culture centre and not a municipal portal, a square people walk into.
 
 On **20 October 2025** the fountain in Repin Garden is already covered for winter, a “Summer in Moscow” pavilion beside it. Garden, canal and Repin stills are in the [Bolotnaya Square](/en/galleries/bolotnaya-square/) album.
 
-Along Bolotnaya Embankment, by the House on the Embankment, stands the old **GES-2** power station. **Renzo Piano** rebuilt it in 2015–2021; on 4 December 2021 it opened as the V-A-C House of Culture. On **14 August 2021** a crane set Urs Fischer’s aluminium **Big Clay No. 4**. How they built it and how the clay went up is in a [separate album](/en/galleries/ges-2/). Not the square — the neighbouring canal bank.
+Along Bolotnaya Embankment, by the House on the Embankment, stands the old **GES-2** power station. **Renzo Piano** rebuilt it in 2015-2021; on 4 December 2021 it opened as the V-A-C House of Culture. On **14 August 2021** a crane set Urs Fischer’s aluminium **Big Clay No. 4**. How they built it and how the clay went up is in a [separate album](/en/galleries/ges-2/). Not the square: the neighbouring canal bank.
 
 On 11 July 2024 a [pedestrian bridge](/en/galleries/most-balchug/) opened across the canal: the Balchug spit (Peter the Great) to Krymskaya Embankment and Muzeon. It is not the square.
 
-On **20 June 2026** works **under Maly Kamenny Bridge** are visible from the GES-2 ramp. On **7 September** the steps already look onto a [new footbridge](/en/galleries/most-bolotnaya-2026/) in the canal — toward Repin Garden. It is not the 2024 Balchug bridge.
+On **20 June 2026** works **under Maly Kamenny Bridge** are visible from the GES-2 ramp. On **7 September** the steps already look onto a [new footbridge](/en/galleries/most-bolotnaya-2026/) in the canal, toward Repin Garden. It is not the 2024 Balchug bridge.
 
 From June until 8 October 2026 the camera was off: scaffolding on the Serafimovicha facade. On 8 October part of the scaffold came down and the picture plays again from the [camera page](/en/cameras/serafimovich/). By September the middle of the house was grey, windows without film. The repair log is in [Repair and scaffolding 2026](/en/remont-lesa-2026/).

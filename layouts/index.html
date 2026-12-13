@@ -118,7 +118,7 @@
       {{ partial "weather-map.html" (dict "id" "home") }}
     </section>
 
-    <!-- FAQ — SEO + clarity -->
+    <!-- FAQ: SEO + clarity -->
     <section class="home-section home-faq" aria-labelledby="home-faq-title">
       <div class="home-section__header">
         <h2 id="home-faq-title">{{ if $isRu }}Частые вопросы{{ else }}FAQ{{ end }}</h2>
@@ -138,7 +138,7 @@
         </details>
         <details class="faq-item">
           <summary>{{ if $isRu }}Есть английская версия?{{ else }}Is there a Russian version?{{ end }}</summary>
-          <p>{{ if $isRu }}Да — переключатель языка в шапке (Ru / En).{{ else }}Yes — use the language switch in the header (Ru / En). The default locale is Russian.{{ end }}</p>
+          <p>{{ if $isRu }}Да, переключатель языка в шапке (Ru / En).{{ else }}Yes, use the language switch in the header (Ru / En). The default locale is Russian.{{ end }}</p>
         </details>
       </div>
     </section>

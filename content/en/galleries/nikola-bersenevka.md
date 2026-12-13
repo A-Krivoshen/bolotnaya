@@ -1,12 +1,12 @@
 ---
 slug: nikola-bersenevka
 title: St Nicholas on Bersenevka
-description: Church of St Nicholas on Bersenevka and the Averkii Kirillov chambers — 17th century, beside the House on the Embankment.
+description: Church of St Nicholas on Bersenevka and the Averkii Kirillov chambers, 17th century, beside the House on the Embankment.
 translationKey: gallery-nikola-bersenevka
 weight: 2
 images:
   - src: /images/galleries/history/bersenevka/church-porch.jpg
-    caption: Porch and kokoshniki. Stone church of 1656–1657, photographed 2023.
+    caption: Porch and kokoshniki. Stone church of 1656-1657, photographed 2023.
   - src: /images/galleries/history/bersenevka/church-kokoshniki.jpg
     caption: Kokoshniki and domes.
   - src: /images/galleries/history/bersenevka/church-windows.jpg
@@ -22,7 +22,7 @@ images:
   - src: /images/galleries/history/bersenevka/kirillov-arcade.jpg
     caption: Arcade of the chambers, 17th-century uzorochye.
   - src: /images/galleries/history/bersenevka/kirillov-detail.jpg
-    caption: Detail — barrel vault and white-stone columns.
+    caption: Detail, barrel vault and white-stone columns.
   - src: /images/galleries/history/bersenevka/wooden-belfry.jpg
     caption: Wooden belfry in the churchyard.
   - src: /images/galleries/history/bersenevka/saints-fresco.jpg

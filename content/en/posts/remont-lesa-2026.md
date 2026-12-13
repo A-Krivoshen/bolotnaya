@@ -18,7 +18,7 @@ I am opening **[Repair and scaffolding 2026](/en/remont-lesa-2026/)**. The album
 - scaffold and the mesh that closed the view;
 - old paint coming off and a hoist in July;
 - new whitewash in August;
-- two phone clips — a crane on 19 July and a cradle on 18 August.
+- two phone clips: a crane on 19 July and a cradle on 18 August.
 
 There are no old-stream screenshots in this batch. If they turn up, they go in a separate “before” block.
 

@@ -4,7 +4,7 @@
 {{- $image := site.Params.partner.image | default "" -}}
 {{- $w := site.Params.partner.width | default 468 -}}
 {{- $h := site.Params.partner.height | default 60 -}}
-{{- $label := cond (eq $lang "ru") (printf "%s — партнёр трансляции" $name) (printf "%s, stream partner" $name) -}}
+{{- $label := cond (eq $lang "ru") (printf "%s, партнёр трансляции" $name) (printf "%s, stream partner" $name) -}}
 {{- if and $url $image -}}
 <div class="sp-banner partner-banner">
   <a class="sp-banner__link partner-banner__link" href="{{ $url }}" target="_blank" rel="sponsored nofollow noopener">

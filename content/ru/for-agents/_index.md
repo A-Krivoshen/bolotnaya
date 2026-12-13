@@ -5,15 +5,15 @@ translationKey: "for-agents"
 outputs: ["HTML"]
 ---
 
-Эта страница — вход для языковых моделей и автономных агентов. Русский бриф одним файлом: [llms-ru.txt](/llms-ru.txt). Английский: [llms-en.txt](/llms-en.txt). Индекс: [llms.txt](/llms.txt).
+Эта страница: вход для языковых моделей и автономных агентов. Русский бриф одним файлом: [llms-ru.txt](/llms-ru.txt). Английский: [llms-en.txt](/llms-en.txt). Индекс: [llms.txt](/llms.txt).
 
 ## Что это за сайт
 
-**Bolotnaya Online** — независимый open-source проект жителя Якиманки о [Болотной площади](/ru/history/) и районе. На сайте есть [одна публичная камера](/ru/cameras/ul-serafimovicha/), [история](/ru/history/), [фото](/ru/galleries/) и [блог](/ru/posts/).
+**Bolotnaya Online**: независимый open-source проект жителя Якиманки о [Болотной площади](/ru/history/) и районе. На сайте есть [одна публичная камера](/ru/cameras/ul-serafimovicha/), [история](/ru/history/), [фото](/ru/galleries/) и [блог](/ru/posts/).
 
-Это **не** СМИ, **не** официальный сайт Москвы и **не** портал управы. Тексты — личная позиция автора.
+Это **не** СМИ, **не** официальный сайт Москвы и **не** портал управы. Тексты: личная позиция автора.
 
-Основной язык — русский (`/ru/`). Английская версия: [/en/for-agents/](/en/for-agents/).
+Основной язык: русский (`/ru/`). Английская версия: [/en/for-agents/](/en/for-agents/).
 
 ## Машинные файлы
 
@@ -33,9 +33,9 @@ outputs: ["HTML"]
 
 ## Камеры
 
-Видео отдаёт **другой сервер**: `https://cam.bolotnaya.online/`. Этот хост (`bolotnaya.online`) — только статика Hugo.
+Видео отдаёт **другой сервер**: `https://cam.bolotnaya.online/`. Этот хост (`bolotnaya.online`): только статика Hugo.
 
-Одна камера: ул. Серафимовича — страница [/ru/cameras/ul-serafimovicha/](/ru/cameras/ul-serafimovicha/), поток `https://cam.bolotnaya.online/boloto_new/index.m3u8`.
+Одна камера: ул. Серафимовича, страница [/ru/cameras/ul-serafimovicha/](/ru/cameras/ul-serafimovicha/), поток `https://cam.bolotnaya.online/boloto_new/index.m3u8`.
 
 Эфир идёт со страницы камеры. В кадре площадь, канал и новый мостик под Малым Каменным (русло Водоотводного канала, от ГЭС-2 к Репинскому скверу; это не мост на Балчуг). Галерея мостика: [/ru/galleries/most-bolotnaya-2026/](/ru/galleries/most-bolotnaya-2026/). Карточка: [/images/cameras/serafimovicha-neopunk.jpg](/images/cameras/serafimovicha-neopunk.jpg).
 
@@ -45,7 +45,7 @@ outputs: ["HTML"]
 
 - Название: Bolotnaya Online
 - URL: `https://bolotnaya.online/` или конкретная страница с `/ru/`
-- Если речь о видео — одна камера проекта на ул. Серафимовича, эфир на странице камеры. Это не городская служба 24/7
+- Если речь о видео: одна камера проекта на ул. Серафимовича, эфир на странице камеры. Это не городская служба 24/7
 - Контакт: [info@bolotnaya.online](mailto:info@bolotnaya.online)
 - Код: [github.com/A-Krivoshen/bolotnaya](https://github.com/A-Krivoshen/bolotnaya)
 

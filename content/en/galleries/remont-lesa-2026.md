@@ -8,7 +8,7 @@ weight: 6
 images:
   - src: /images/galleries/lesa-2026/lesa-2026-timelapse-v3.mp4
     thumb: /images/galleries/lesa-2026/lesa-2026-timelapse-poster.jpg
-    caption: June–August timelapse. 16 street stills, 24 seconds.
+    caption: June-August timelapse. 16 street stills, 24 seconds.
   - src: /images/galleries/lesa-2026/2026-06-05-12-46-55.jpg
     caption: 5 June 2026. Scaffolding already up along the Serafimovicha facade
   - src: /images/galleries/lesa-2026/2026-06-13-09-19-44.jpg
@@ -19,13 +19,13 @@ images:
     caption: 16 July 2026. Old paint stripped, a hoist on the facade
   - src: /images/galleries/lesa-2026/2026-07-19-14-00-57.mp4
     thumb: /images/galleries/lesa-2026/2026-07-19-14-00-57.jpg
-    caption: 19 July 2026. Crane by the scaffolded building — a 6-second clip from the road
+    caption: 19 July 2026. Crane by the scaffolded building, a 6-second clip from the road
   - src: /images/galleries/lesa-2026/2026-07-19-14-01-03.jpg
     caption: 19 July 2026. Crane by the scaffolded house, Udarnik dome
   - src: /images/galleries/lesa-2026/2026-07-28-15-45-41.jpg
     caption: 28 July 2026. The building in mesh, from the square
   - src: /images/galleries/lesa-2026/2026-08-08-18-59-27.jpg
-    caption: 8 August 2026. Builder's Day — a hard hat on Vodootvodny Canal
+    caption: 8 August 2026. Builder's Day, a hard hat on Vodootvodny Canal
   - src: /images/galleries/lesa-2026/2026-08-08-18-59-38.jpg
     caption: 8 August 2026. “70 years of Builder's Day” and the boat Unikum
   - src: /images/galleries/lesa-2026/2026-08-15-12-32-11.jpg
@@ -46,7 +46,7 @@ images:
     caption: 18 August 2026. Wider view from the square
   - src: /images/galleries/lesa-2026/2026-08-18-11-42-04.mp4
     thumb: /images/galleries/lesa-2026/2026-08-18-11-42-04.jpg
-    caption: 18 August 2026. Cradle on the facade — a 20-second clip from a phone
+    caption: 18 August 2026. Cradle on the facade, a 20-second clip from a phone
   - src: /images/galleries/lesa-2026/2026-08-24-08-05-22.jpg
     caption: 24 August 2026. Hoist in the middle, mesh still on part of the facade
   - src: /images/galleries/lesa-2026/2026-08-24-08-05-25.jpg
@@ -68,7 +68,7 @@ images:
   - src: /images/galleries/lesa-2026/2026-09-04-11-41-18.jpg
     caption: 4 September 2026. Grey facade from the square, scaffold only at the edges
   - src: /images/galleries/lesa-2026/2026-09-04-11-41-24.jpg
-    caption: 4 September 2026. From the Serafimovicha stop — the square side still in mesh
+    caption: 4 September 2026. From the Serafimovicha stop, the square side still in mesh
   - src: /images/galleries/lesa-2026/2026-09-04-11-41-40.jpg
     caption: 4 September 2026. Grey facade and the one-storey shop wing
   - src: /images/galleries/lesa-2026/2026-09-04-11-41-45.jpg

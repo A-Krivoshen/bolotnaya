@@ -342,7 +342,7 @@
   // Add or refresh exp/sig without a second '?', and without dropping
   // other query params (session= on MediaMTX variants, already-signed
   // relative URIs in the rewritten master). Do not rebase relative URLs
-  // against the site origin — hls.js already resolves them vs the master.
+  // against the site origin, hls.js already resolves them vs the master.
   function withSig(url){
     if (!camToken.sig || !url) return url;
     const hashAt = url.indexOf('#');
@@ -542,7 +542,7 @@
       hls.on(window.Hls.Events.ERROR, function(event, data){
         if (!data || !data.fatal) return;
         if (data.response && (data.response.code === 401 || data.response.code === 403)) dropToken();
-        // Only fall back if the master itself never loaded — not on a later media glitch.
+        // Only fall back if the master itself never loaded, not on a later media glitch.
         const canFallback = !!configuredMaster(video) && !!fallbackUrl && url !== fallbackUrl && video.dataset.hlsUsingFallback !== '1' && !(hls.levels && hls.levels.length);
         if (canFallback) {
           video.dataset.hlsUsingFallback = '1';
@@ -614,7 +614,7 @@
 
   // Antiblock wall switch comes from config.toml (params.antiblockWall) via
   // data-antiblock-wall="on|off" on .camera-container. "off": no pubmatic probe,
-  // no 1.5 s wait, player never hidden — stream starts for everyone.
+  // no 1.5 s wait, player never hidden, stream starts for everyone.
   function antiblockWallOn(){
     const box = document.querySelector('[data-antiblock-wall]');
     return !!box && box.getAttribute('data-antiblock-wall') === 'on';

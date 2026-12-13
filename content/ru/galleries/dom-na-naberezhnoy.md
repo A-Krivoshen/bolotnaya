@@ -1,7 +1,7 @@
 ---
 slug: dom-na-naberezhnoy
 title: Дом на набережной
-description: Живые фото дома 2018–2024, музей во дворе (сейчас закрыт) и ИИ-анимации архива.
+description: Живые фото дома 2018-2024, музей во дворе (сейчас закрыт) и ИИ-анимации архива.
 translationKey: gallery-dom-na-naberezhnoy
 weight: 3
 images:
@@ -12,13 +12,13 @@ images:
   - src: /images/galleries/domnanaberzhnoy/2019-04-16-facade.jpg
     caption: Фасад, апрель 2019.
   - src: /images/galleries/domnanaberzhnoy/2018-09-25-iofan-plaque.jpg
-    caption: "Сентябрь 2018. Табличка: комплекс Дома правительства, 1928–1931, архитектор Борис Иофан."
+    caption: "Сентябрь 2018. Табличка: комплекс Дома правительства, 1928-1931, архитектор Борис Иофан."
   - src: /images/galleries/domnanaberzhnoy/trifonov-plaque.jpg
-    caption: "Юрий Трифонов жил здесь в 1931–1939 и написал роман «Дом на набережной»."
+    caption: "Юрий Трифонов жил здесь в 1931-1939 и написал роман «Дом на набережной»."
   - src: /images/galleries/domnanaberzhnoy/2019-05-04-badenkov-plaque.jpg
     caption: Май 2019. Мемориальная доска Петру Баденкову.
   - src: /images/galleries/domnanaberzhnoy/2019-05-04-estrada-udarnik.jpg
-    caption: Май 2019. Кинотеатр «Ударник» / Театр эстрады — часть комплекса.
+    caption: Май 2019. Кинотеатр «Ударник» / Театр эстрады, часть комплекса.
   - src: /images/galleries/domnanaberzhnoy/2019-10-11-autumn-facade.jpg
     caption: Двор дома осенью, октябрь 2019.
   - src: /images/galleries/domnanaberzhnoy/2020-04-04-udarnik-repair.jpg
@@ -34,15 +34,15 @@ images:
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-entrance.jpg
     caption: Апрель 2019. Вход в музей «Дом на набережной» во дворе. Сейчас музей закрыт.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-12-17-sign.jpg
-    caption: Декабрь 2019. Указатель — вход через арку с ул. Серафимовича.
+    caption: Декабрь 2019. Указатель, вход через арку с ул. Серафимовича.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-build-photos.jpg
-    caption: "Музей, апрель 2019. Строительство Дома ЦИК и СНК, 1928–1931."
+    caption: "Музей, апрель 2019. Строительство Дома ЦИК и СНК, 1928-1931."
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-model.jpg
     caption: Апрель 2019. Макет дома. Всехсвятская переименована в Серафимовича в 1933-м.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-ww2-board.jpg
     caption: Апрель 2019. «Вечная память» жителям дома, погибшим на фронтах ВОВ.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-room.jpg
-    caption: Апрель 2019. Комната-экспозиция — радио, машинка, телефоны.
+    caption: Апрель 2019. Комната-экспозиция, радио, машинка, телефоны.
   - src: /images/galleries/domnanaberzhnoy/museum/2019-04-16-residents.jpg
     caption: Апрель 2019. Карточки жильцов на столе в музейной квартире.
   - src: >-
@@ -182,5 +182,5 @@ images:
     caption: ИИ-анимация дома. Не фотография.
 ---
 
-Фасад и набережная — живые кадры 2018–2024. Дальше — **музей «Дом на набережной»** во дворе, апрель–декабрь 2019: макет, стройка 1928–1931, комнаты-экспозиции. Музей сейчас закрыт; посетителей со спины в альбом не клал. ИИ-анимации в конце — не фотографии; дом, стройка и чуть района собраны отдельно в [Дом на набережной — архив](/ru/galleries/ozhivlennyj-arhiv/).
+Фасад и набережная: живые кадры 2018-2024. Дальше идёт **музей «Дом на набережной»** во дворе, апрель-декабрь 2019: макет, стройка 1928-1931, комнаты-экспозиции. Музей сейчас закрыт; посетителей со спины в альбом не клал. ИИ-анимации в конце, не фотографии; дом, стройка и чуть района собраны отдельно в [Дом на набережной, архив](/ru/galleries/ozhivlennyj-arhiv/).
 

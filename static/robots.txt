@@ -1,4 +1,4 @@
-# Bolotnaya Online — https://bolotnaya.online/
+# Bolotnaya Online, https://bolotnaya.online/
 # Search engines + AI crawlers: public content is allowed.
 # AI index: https://bolotnaya.online/llms.txt
 #           https://bolotnaya.online/llms-ru.txt

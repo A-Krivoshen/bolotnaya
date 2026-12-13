@@ -69,7 +69,7 @@ images:
   - src: /images/galleries/Bolotnya_square/IMG_20230107_153035.jpg
     caption: 7 января 2023. Новогодняя инсталляция «2023»
   - src: /images/galleries/Bolotnya_square/PANO_20200112_134411.jpg
-    caption: 12 января 2020. Скульптуры «Дети — жертвы пороков взрослых»
+    caption: 12 января 2020. Скульптуры «Дети, жертвы пороков взрослых»
   - src: /images/galleries/Bolotnya_square/Screenshot_20200727_104931.png
     caption: 27 июля 2020. Фонтаны на Водоотводном канале и памятник Петру I
   - src: /images/galleries/Bolotnya_square/IMG_20251020_174240.jpg

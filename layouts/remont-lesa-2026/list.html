@@ -77,8 +77,8 @@
         <a class="home-section__link" href="{{ .RelPermalink }}">{{ if $isRu }}Весь альбом →{{ else }}Full album →{{ end }}</a>
       {{ end }}
     </div>
-    {{- $emptyAlbum := "The album is still being assembled — frames will appear here." -}}
-    {{- if $isRu }}{{ $emptyAlbum = "Альбом ещё собираем — кадры появятся здесь." }}{{ end -}}
+    {{- $emptyAlbum := "The album is still being assembled, frames will appear here." -}}
+    {{- if $isRu }}{{ $emptyAlbum = "Альбом ещё собираем, кадры появятся здесь." }}{{ end -}}
     {{ partial "photo-grid.html" (dict
       "Page" .
       "photos" $stills
