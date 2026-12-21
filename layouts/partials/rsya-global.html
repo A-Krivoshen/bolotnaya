@@ -1,0 +1,10 @@
+{{- if hugo.IsProduction -}}
+<!-- Yandex.RTB: Floor Ad and Fullscreen, desktop and touch -->
+<script>
+window.yaContextCb.push(function () {
+  var touch = Ya.Context.AdvManager.getPlatform() === 'touch';
+  Ya.Context.AdvManager.render({ blockId: touch ? 'R-A-19616132-15' : 'R-A-19616132-14', type: 'floorAd', platform: touch ? 'touch' : 'desktop' });
+  Ya.Context.AdvManager.render({ blockId: touch ? 'R-A-19616132-17' : 'R-A-19616132-16', type: 'fullscreen', platform: touch ? 'touch' : 'desktop' });
+});
+</script>
+{{- end -}}

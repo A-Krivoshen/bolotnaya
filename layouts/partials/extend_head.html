@@ -12,14 +12,11 @@
 
 {{- if hugo.IsProduction -}}
 <meta name="yandex-verification" content="912f939c1daa1856" />
-{{- /* Official RSA loader, once, in head, on camera pages: the player renders block 12.
-     Autoplacement (ap-loader, page 19616132) is added by loadAds() below on every page,
-     camera pages included; loadAds() reuses this context.js instead of adding a second one. */ -}}
-{{- if and (eq .Section "cameras") (eq .Kind "page") (or .Params.stream_url .Params.hls_url) }}
+{{- /* Yandex.RTB loader, once per page, right away. Blocks are manual:
+     camera 12 (cam-ad.js), inline 18/19 (rsya-block.html), floor/fullscreen 14-17 (rsya-global.html). */}}
 <!-- Yandex.RTB -->
 <script>window.yaContextCb=window.yaContextCb||[]</script>
 <script src="https://yandex.ru/ads/system/context.js" async></script>
-{{- end }}
 <script>
 (function () {
   function loadMetrika() {
@@ -32,40 +29,10 @@
     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=52478860', 'ym');
     try { ym(52478860, 'init', { ssr:true, clickmap:true, accurateTrackBounce:true, trackLinks:true }); } catch (e) {}
   }
-  function loadAds() {
-    if (window.__bolotnayaAds) return;
-    window.__bolotnayaAds = 1;
-    window.yaContextCb = window.yaContextCb || [];
-    if (!document.querySelector('script[src*="yandex.ru/ads/system/context.js"]')) {
-      var s1 = document.createElement('script');
-      s1.src = 'https://yandex.ru/ads/system/context.js';
-      s1.async = true;
-      document.head.appendChild(s1);
-    }
-    var s2 = document.createElement('script');
-    s2.src = 'https://yandex.ru/ads/system/ap-loader.js';
-    s2.async = true;
-    s2.setAttribute('data-page-id', '19616132');
-    document.head.appendChild(s2);
-  }
-  function afterLoad(fn, ms) {
-    function go() {
-      if ('requestIdleCallback' in window) requestIdleCallback(fn, { timeout: ms });
-      else setTimeout(fn, ms);
-    }
-    if (document.readyState === 'complete') go();
-    else window.addEventListener('load', go);
-  }
   // Count the visit as soon as the tag can run. Waiting for window
   // load dropped short visits, and a hung third-party asset never
   // fired load at all.
   loadMetrika();
-  // Ads paint a large image and steal LCP in lab tests. Load on first
-  // gesture, with a late fallback so real visitors still see them.
-  ['scroll','click','touchstart','keydown'].forEach(function (ev) {
-    window.addEventListener(ev, loadAds, { once: true, passive: true });
-  });
-  afterLoad(function () { setTimeout(loadAds, 12000); }, 0);
 })();
 </script>
 {{- end -}}

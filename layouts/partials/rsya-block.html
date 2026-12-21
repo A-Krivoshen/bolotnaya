@@ -1,0 +1,12 @@
+{{- /* Inline Yandex.RTB block. Usage: partial "rsya-block.html" (dict "id" "18" "feed" true) */ -}}
+{{- if hugo.IsProduction -}}
+{{- $id := printf "R-A-19616132-%s" .id -}}
+<div class="rsya-block" style="margin:2rem 0">
+  <div id="yandex_rtb_{{ $id }}"></div>
+</div>
+<script>
+window.yaContextCb.push(function () {
+  Ya.Context.AdvManager.render({ blockId: '{{ $id }}', renderTo: 'yandex_rtb_{{ $id }}'{{ if .feed }}, type: 'feed'{{ end }} });
+});
+</script>
+{{- end -}}

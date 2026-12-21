@@ -110,6 +110,8 @@
     </section>
     {{ end }}
 
+    {{ partial "rsya-block.html" (dict "id" "19") }}
+
     <!-- Weather + map -->
     <section class="home-section home-place" aria-labelledby="home-place-title">
       <div class="home-section__header">
@@ -143,4 +145,6 @@
       </div>
     </section>
   </section>
+
+    {{ partial "rsya-block.html" (dict "id" "18" "feed" true) }}
 {{ end }}

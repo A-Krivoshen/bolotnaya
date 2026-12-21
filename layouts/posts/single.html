@@ -22,9 +22,13 @@
       {{ .Content }}
     </div>
 
+    {{ partial "rsya-block.html" (dict "id" "19") }}
+
     <div style="margin-top: 3rem; border-top: 1px solid var(--border); padding-top: 1rem;">
       <a href="{{ "posts/" | relLangURL }}" class="btn btn-secondary">{{ if eq $.Site.Language.Lang "ru" }}← Назад к блогу{{ else }}← Back to blog{{ end }}</a>
     </div>
+
+    {{ partial "rsya-block.html" (dict "id" "18" "feed" true) }}
   </article>
 </div>
 {{ end }}
