@@ -7,12 +7,12 @@ tags: ["Gorky Park", "museum", "Yakimanka", "Winter in Moscow", "exhibition"]
 description: "The restored Main Entrance Arch of Gorky Park hosts the Gliding Upward exhibition marking 95 years of the park's ice rink, with access to the rooftop observation deck. Verified Mosbilet prices from 325 RUB, guided tours and evening hours."
 summary: "The restored Main Entrance Arch of Gorky Park hosts the Gliding Upward exhibition marking 95 years of the park's ice rink, with access to the rooftop observation deck. Verified Mosbilet prices from 325 RUB, guided tours and evening hours."
 images:
-  - /images/galleries/history/2018-12-29-ice-kremlin.jpg
+  - /images/posts/skolzhenie-vverh-arka-parka-gorkogo-2026/park-gorkogo-vecher-zima.jpg
 sitemap:
   priority: 0.8
 ---
 
-![Winter view of the frozen Moskva River, Bolshoy Kamenny Bridge and the House on the Embankment in December](/images/galleries/history/2018-12-29-ice-kremlin.jpg)
+![Illuminated winter arch on Pushkinskaya Embankment in Gorky Park at night](/images/posts/skolzhenie-vverh-arka-parka-gorkogo-2026/park-gorkogo-vecher-zima.jpg)
 
 If you are walking around Yakimanka, Muzeon or Bolotnaya Square and want a warm indoor stop with a winter view over central Moscow, the newly restored Main Entrance Arch of Gorky Park (9 Krymsky Val Street, Building 11) is open nearby. On 21 December, [mos.ru](https://www.mos.ru/news/item/180437073/) featured the Gorky Park Museum in its guide to city museums open late on weekday evenings.
 
